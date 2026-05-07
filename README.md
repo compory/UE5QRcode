@@ -1,11 +1,11 @@
 本插件适用于虚幻5.5.4引擎，其他虚幻版本支持暂时未知，支持安卓与windows系统
 
-之前我做自己同人项目时，让AI结合了其他开发者的代码和开源项目写了二维码生成和读取的插件，想着fab商城上都是付费的二维码插件，网络上也很少有人分享这类功能，于是我就将此搬到了github上，大家想使用这个项目直接用就可以了，无须告知，若有侵权，请尝试联系电子邮箱：xuan1366847@163.com
+之前我做自己同人项目时，让AI结合了其他开发者的代码和开源项目写了二维码生成和读取的插件，想着fab商城上都是付费的二维码插件，网络上也很少有人分享这类功能，于是我就将此搬到了github上，大家想使用这个项目直接用就可以了，无须告知
 以下是这个插件的自述文件：
 
 This plugin is suitable for the Unreal Engine 5.5.4, and its support for other Unreal versions is currently unknown. It supports both Android and Windows systems
 
-When I was working on my own doujin project before, I had AI combine the code of other developers and open-source projects to write a plugin for generating and reading QR codes. I thought that paid QR code plugins were available on fab stores, and there were few people sharing such features on the internet. So I moved this to GitHub, and everyone who wanted to use this project could use it directly.No need to inform, if there is any infringement, please try contacting email:xuan1366847@163.com
+When I was working on my own doujin project before, I had AI combine the code of other developers and open-source projects to write a plugin for generating and reading QR codes. I thought that paid QR code plugins were available on fab stores, and there were few people sharing such features on the internet. So I moved this to GitHub, and everyone who wanted to use this project could use it directly.No need to inform.
 The following is the self description file of this plugin:
 
 # QR码工具集插件（QRCodeTools）
