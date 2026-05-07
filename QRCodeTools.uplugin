@@ -1,0 +1,40 @@
+{
+	"FileVersion": 3,
+	"Version": 3,
+	"VersionName": "3.0",
+	"FriendlyName": "QR码工具集",
+	"Description": "Unreal Engine 5 QR码工具插件 - 支持QR码生成和读取功能，支持中文UTF-8编码",
+	"Category": "工具",
+	"CreatedBy": "Xunx",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"EnabledByDefault": false,
+	"IsBetaVersion": false,
+	"Installed": true,
+	"EngineVersion": "5.5.0",
+	"Localization":
+	{
+		"Native": ["zh-CN", "en"]
+	},
+	"Modules": [
+		{
+			"Name": "QRCodeTools",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"WhitelistPlatforms": [
+				"Win64",
+				"Android"
+			],
+			"AdditionalDependencies": [
+				"Engine",
+				"CoreUObject",
+				"ImageWrapper",
+				"ImageCore",
+				"MediaAssets"
+			]
+		}
+	]
+}
