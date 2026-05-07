@@ -146,30 +146,29 @@ FQRDecodeResult Result2 = UQRCodeToolsComponent::ReadQRCodeFromTexture(MyTexture
 | Format | String | 二维码格式类型 |
 | ErrorMessage | String | 错误信息 |
 
----
-#QR Code Tool Set Plugin (QRCodeTools)
--Plugin Introduction
--QRCodeTools is a QR code processing plugin developed specifically for Unreal Engine 5 This plugin provides complete QR code generation and recognition functions, supports Chinese UTF-8 encoding, and is suitable for Windows 64 bit and Android platforms. The plugin is based on the mature ZXing library for QR code recognition and uses the qrencode library for QR code generation, ensuring the stability and compatibility of the functionality. This plugin provides a convenient solution for both dynamically generating QR code content within the game and scanning QR codes through a camera.
-##Core functions
+# QR Code Tool Set Plugin (QRCodeTools)
+- Plugin Introduction
+- QRCodeTools is a QR code processing plugin developed specifically for Unreal Engine 5 This plugin provides complete QR code generation and recognition functions, supports Chinese UTF-8 encoding, and is suitable for Windows 64 bit and Android platforms. The plugin is based on the mature ZXing library for QR code recognition and uses the qrencode library for QR code generation, ensuring the stability and compatibility of the functionality. This plugin provides a convenient solution for both dynamically generating QR code content within the game and scanning QR codes through a camera.
+## Core functions
 
-###QR code generation
+### QR code generation
 -Supports Chinese UTF-8 encoding
 -Multiple encoding modes: automatic/numeric/alphanumeric/byte/Chinese character
 -Four error correction levels: L (7%)/M (15%)/Q (25%)/H (30%)
 -Customizable foreground color, background color, and transparent channel
 
-###QR code reading
+### QR code reading
 -Supports multiple data sources: image files/textures/MediaTexture/pixel data
 -Supported formats: PNG, JPG, BMP, etc
 -Support video capture and real-time camera scanning
 
 ---
 
-##Blueprint node call
+## Blueprint node call
 
-###Generate QR code
+### Generate QR code
 
-**GeneratedQRCode (full parameter version)**
+** GeneratedQRCode (full parameter version)**
 ```
 Category: QR Code>Generate
 Input
@@ -198,7 +197,7 @@ output:
 -Return Value (FQRCodeResult) - Contains Texture and Size
 ```
 
-###Read QR code
+### Read QR code
 
 **ReadQRCodeFromFile**
 ```
@@ -240,7 +239,7 @@ Output: Return Value (Boolean)
 
 ---
 
-##C++calling methods
+## C++calling methods
 
 ```cpp
 #include "QRCodeToolsComponent.h"
@@ -269,7 +268,7 @@ FQRDecodeResult Result2 = UQRCodeToolsComponent::ReadQRCodeFromTexture(MyTexture
 
 ---
 
-##Return value structure
+## Return value structure
 
 ### FQRCodeResult
 |Field | Type | Description|
