@@ -146,6 +146,7 @@ FQRDecodeResult Result2 = UQRCodeToolsComponent::ReadQRCodeFromTexture(MyTexture
 | Format | String | 二维码格式类型 |
 | ErrorMessage | String | 错误信息 |
 
+---
 #QR Code Tool Set Plugin (QRCodeTools)
 -Plugin Introduction
 -QRCodeTools is a QR code processing plugin developed specifically for Unreal Engine 5 This plugin provides complete QR code generation and recognition functions, supports Chinese UTF-8 encoding, and is suitable for Windows 64 bit and Android platforms. The plugin is based on the mature ZXing library for QR code recognition and uses the qrencode library for QR code generation, ensuring the stability and compatibility of the functionality. This plugin provides a convenient solution for both dynamically generating QR code content within the game and scanning QR codes through a camera.
